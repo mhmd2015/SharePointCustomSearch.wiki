@@ -1,5 +1,9 @@
 To build a custom search in Blazor that consumes SharePoint REST API and includes a Bootstrap Search Box, Refiners, Paging, and Hover content, you will need to do the following:
 
+[[https://raw.githubusercontent.com/mhmd2015/SharePointCustomSearch/master/Search%20Diagram.png]]
+
+[[https://raw.githubusercontent.com/mhmd2015/SharePointCustomSearch/master/Search%20MindMap.png]]
+
 Create a new Blazor project in Visual Studio.
 
 Add the Bootstrap NuGet package to your project.
