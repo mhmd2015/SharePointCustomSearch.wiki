@@ -2,7 +2,7 @@ To build a custom search in Blazor that consumes SharePoint REST API and include
 
 [[https://raw.githubusercontent.com/mhmd2015/SharePointCustomSearch/master/Search%20Diagram.png]]
 
-[[https://raw.githubusercontent.com/mhmd2015/SharePointCustomSearch/master/Search%20MindMap.png]]
+
 
 Create a new Blazor project in Visual Studio.
 
@@ -19,5 +19,8 @@ Display the search results using a grid or table, and include columns for the re
 Add refiners to allow the user to filter the search results by various criteria. You can use the SharePoint REST API to retrieve the available refiners and their values, and display them using checkboxes or a dropdown menu.
 
 Add paging to the search results, so that only a certain number of results are displayed at a time. You can use the @page directive and the Pager component from the Bootstrap NuGet package to implement paging.
+
+[[https://raw.githubusercontent.com/mhmd2015/SharePointCustomSearch/master/Search%20MindMap.png]]
+
 
 Add hover content to display additional information about each search result when the user hovers over it. You can use the @onmouseover and @onmouseout attributes to show and hide the hover content.
